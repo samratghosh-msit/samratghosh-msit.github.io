@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Samrat Ghosh — AI/ML &amp; Full-Stack Developer</title>
+  <meta
+    name="description"
+    content="Portfolio of Samrat Ghosh — B.Tech IT @ MSIT (GGSIPU), building applied AI/ML systems, Graph Neural Networks, and full-stack intelligent platforms."
+  />
+  <meta name="theme-color" content="#0A0E14" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body id="top">
+  <!-- Preloader -->
+  <div id="preloader" class="preloader" aria-hidden="true">
+    <div class="preloader-text">booting portfolio<span class="cursor-block"></span></div>
+  </div>
+
+  <!-- Background Grid & Ambient Glows -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="glow glow-amber" aria-hidden="true"></div>
+  <div class="glow glow-cyan" aria-hidden="true"></div>
+
+  <!-- Top Scroll Progress Bar -->
+  <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Sticky Navbar -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-tilde">~/</span><span>samratghosh-msit</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#about">About</a>
+        <a href="#stack">Stack</a>
+        <a href="#experience">Background</a>
+        <a href="#work">Work</a>
+        <a href="#github">GitHub</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <a
+        href="https://github.com/samratghosh-msit"
+        target="_blank"
+        rel="noreferrer"
+        class="btn btn-outline btn-sm nav-cta"
+      >
+        <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true">
+          <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.69-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.03 11.03 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14 0 1.54-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.52 11.52 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
+        </svg>
+        GitHub
+      </a>
+
+      <button
+        id="menu-toggle"
+        class="menu-toggle"
+        type="button"
+        aria-label="Toggle menu"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+      >
+        <span class="menu-dot"></span>
+        <span class="menu-lines" aria-hidden="true"></span>
+      </button>
+    </div>
+
+    <div id="mobile-menu" class="mobile-menu" hidden>
+      <a href="#about">About</a>
+      <a href="#stack">Stack</a>
+      <a href="#experience">Background</a>
+      <a href="#work">Work</a>
+      <a href="#github">GitHub</a>
+      <a href="#contact">Contact</a>
+      <a href="https://github.com/samratghosh-msit" target="_blank" rel="noreferrer" class="mobile-ext">GitHub profile ↗</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero container">
+      <div class="hero-left reveal">
+        <div class="hero-status">
+          <span class="pulse-dot"></span>
+          <span>New Delhi, India · open to AI/ML &amp; SWE roles</span>
+        </div>
+
+        <h1 class="hero-title">
+          <span class="hero-first">Samrat</span>
+          <span class="hero-last">Ghosh</span>
+        </h1>
+
+        <p class="hero-lead">
+          I build applied <strong>AI / ML systems</strong>, <strong>Graph Neural Networks</strong>, and full-stack platforms — from messy real-world data pipelines to deployed interfaces.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#work" class="btn btn-amber">View projects</a>
+          <a
+            href="https://github.com/samratghosh-msit"
+            target="_blank"
+            rel="noreferrer"
+            class="btn btn-outline"
+          >
+            GitHub profile <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-right reveal">
+        <div class="window-card terminal-card">
+          <div class="window-bar">
+            <div class="window-dots" aria-hidden="true">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+            </div>
+            <span class="window-title">profile.sh</span>
+          </div>
+          <div class="terminal-body">
+            <div class="cmd-line">
+              <span class="prompt">$</span>
+              <span>gh api users/samratghosh-msit</span>
+            </div>
+            <pre class="json-block">{
+  <span class="j-key">"name"</span>: <span class="j-str">"Samrat Ghosh"</span>,
+  <span class="j-key">"login"</span>: <span class="j-str">"samratghosh-msit"</span>,
+  <span class="j-key">"location"</span>: <span class="j-str">"New Delhi, India"</span>,
+  <span class="j-key">"degree"</span>: <span class="j-str">"B.Tech IT · MSIT '27"</span>,
+  <span class="j-key">"cgpa"</span>: <span class="j-num" >8.29</span>,
+  <span class="j-key">"public_repos"</span>: <span id="term-repos" class="j-num">7</span>,
+  <span class="j-key">"focus"</span>: <span class="j-str">"AI / ML &amp; Graph ML"</span>
+}</pre>
+            <div class="cmd-line cmd-status">
+              <span class="prompt">$</span>
+              <span>status</span>
+              <span class="status-val">shipping clean ML systems</span><span class="cursor-block small"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-cue" aria-label="Scroll to About">
+        <span>SCROLL</span>
+        <span class="scroll-line"></span>
+      </a>
+    </section>
+
+    <!-- 01 ABOUT -->
+    <section id="about" class="section container reveal">
+      <div class="section-tag"><span class="slash">//</span> 01 — About</div>
+      <h2 class="section-heading">Data-rigorous, systems-minded.</h2>
+
+      <div class="about-grid">
+        <div class="about-copy">
+          <p>
+            I'm an Information Technology undergraduate at <strong>Maharaja Surajmal Institute of Technology (MSIT), GGSIPU</strong> in New Delhi (Class of 2027), maintaining an <strong>8.29 / 10 CGPA</strong> with a <strong>9.19 SGPA</strong> in my 6th semester.
+          </p>
+          <p>
+            My work focuses on bridging machine learning models with real software — whether architecting multi-head Graph Attention Networks over 200k+ Bitcoin transactions, isolating corrupted telemetry to prevent leakage in anomaly detectors, or wrapping vision-LLM and facial recognition pipelines into 3-tier web apps.
+          </p>
+          <p>
+            I care about <code class="inline-accent">honest evaluation</code>: temporal splits instead of random shuffling, ROC-AUC and F1 instead of misleading accuracy on imbalanced graphs, and strict secret hygiene so credentials never touch version control.
+          </p>
+        </div>
+
+        <div class="meta-card">
+          <div class="meta-item">
+            <span class="meta-label">Based in</span>
+            <span class="meta-value">New Delhi, India</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Repositories</span>
+            <span class="meta-value"><span id="about-repos">7</span> public</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Focus</span>
+            <span class="meta-value">AI / ML &amp; GNNs</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Education</span>
+            <span class="meta-value">MSIT · IT '27</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 STACK -->
+    <section id="stack" class="section container reveal">
+      <div class="section-tag"><span class="slash">//</span> 02 — Stack</div>
+      <h2 class="section-heading">Tools that show up across my repos.</h2>
+      <p class="section-sub">Core languages, graph deep learning frameworks, APIs, and full-stack tooling.</p>
+
+      <div class="stack-groups">
+        <div class="stack-group">
+          <span class="stack-group-label">Languages</span>
+          <div class="pill-wrap">
+            <span class="stack-pill"><i class="p-dot cyan"></i>Python</span>
+            <span class="stack-pill"><i class="p-dot cyan"></i>C++</span>
+            <span class="stack-pill"><i class="p-dot cyan"></i>Java</span>
+            <span class="stack-pill"><i class="p-dot cyan"></i>TypeScript</span>
+            <span class="stack-pill"><i class="p-dot cyan"></i>JavaScript</span>
+            <span class="stack-pill"><i class="p-dot cyan"></i>SQL</span>
+          </div>
+        </div>
+
+        <div class="stack-group">
+          <span class="stack-group-label">AI / ML &amp; Graph Learning</span>
+          <div class="pill-wrap">
+            <span class="stack-pill"><i class="p-dot amber"></i>PyTorch</span>
+            <span class="stack-pill"><i class="p-dot amber"></i>PyTorch Geometric</span>
+            <span class="stack-pill"><i class="p-dot amber"></i>scikit-learn</span>
+            <span class="stack-pill"><i class="p-dot amber"></i>Hugging Face</span>
+            <span class="stack-pill"><i class="p-dot amber"></i>Gemini API</span>
+            <span class="stack-pill"><i class="p-dot amber"></i>InsightFace</span>
+            <span class="stack-pill"><i class="p-dot amber"></i>OpenCV</span>
+            <span class="stack-pill"><i class="p-dot amber"></i>NetworkX</span>
+            <span class="stack-pill"><i class="p-dot amber"></i>Pandas</span>
+            <span class="stack-pill"><i class="p-dot amber"></i>NumPy</span>
+          </div>
+        </div>
+
+        <div class="stack-group">
+          <span class="stack-group-label">Backend, Web, Databases &amp; DevOps</span>
+          <div class="pill-wrap">
+            <span class="stack-pill"><i class="p-dot cyan"></i>FastAPI</span>
+            <span class="stack-pill"><i class="p-dot cyan"></i>Next.js</span>
+            <span class="stack-pill"><i class="p-dot cyan"></i>Django</span>
+            <span class="stack-pill"><i class="p-dot cyan"></i>Streamlit</span>
+            <span class="stack-pill"><i class="p-dot cyan"></i>Gradio</span>
+            <span class="stack-pill"><i class="p-dot cyan"></i>Prisma ORM</span>
+            <span class="stack-pill"><i class="p-dot cyan"></i>Plotly</span>
+            <span class="stack-pill"><i class="p-dot cyan"></i>PostgreSQL 16</span>
+            <span class="stack-pill"><i class="p-dot cyan"></i>MySQL</span>
+            <span class="stack-pill"><i class="p-dot cyan"></i>SQLite</span>
+            <span class="stack-pill"><i class="p-dot cyan"></i>Docker</span>
+            <span class="stack-pill"><i class="p-dot cyan"></i>Git / GitHub</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 BACKGROUND (Experience, Education & Certifications) -->
+    <section id="experience" class="section container reveal">
+      <div class="section-tag"><span class="slash">//</span> 03 — Background</div>
+      <h2 class="section-heading">Training, education &amp; certifications.</h2>
+
+      <div class="bg-cards-grid">
+        <article class="window-card">
+          <div class="window-bar">
+            <div class="window-dots" aria-hidden="true">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+            </div>
+            <span class="window-title">experience.log</span>
+          </div>
+          <div class="card-body">
+            <div class="entry-head">
+              <h3>Advanced Artificial Intelligence Trainee</h3>
+              <span class="date-badge amber">Summer 2026</span>
+            </div>
+            <div class="entry-org">Flikt Technology Web Solutions · New Delhi, India</div>
+            <p class="entry-desc">
+              Built and deployed an automated <strong>AI Resume Screening &amp; Job Recommendation System</strong> using Google Gemini API (<code>gemini-2.0-flash</code>), local Hugging Face Transformers (<code>TinyLlama-1.1B-Chat</code>, <code>flan-t5-small</code>), and Gradio — handling multi-format PDF/DOCX parsing, skill-gap extraction, and target role matching.
+            </p>
+            <a
+              href="https://github.com/samratghosh-msit/ai-resume-screening-system"
+              target="_blank"
+              rel="noreferrer"
+              class="card-link"
+            >
+              View training project <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="window-card">
+          <div class="window-bar">
+            <div class="window-dots" aria-hidden="true">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+            </div>
+            <span class="window-title">education.json</span>
+          </div>
+          <div class="card-body">
+            <div class="entry-head">
+              <h3>Maharaja Surajmal Institute of Technology</h3>
+              <span class="date-badge cyan">2023 – 2027</span>
+            </div>
+            <div class="entry-org">B.Tech in Information Technology · GGSIPU, New Delhi</div>
+            <div class="score-row">
+              <span class="score-chip">CGPA: 8.29 / 10</span>
+              <span class="score-chip">6th Sem SGPA: 9.19</span>
+            </div>
+            <p class="entry-desc">
+              <strong>Coursework:</strong> Data Structures &amp; Algorithms, Machine Learning, Pattern Recognition &amp; Computer Vision, Deep Learning, DBMS, OOP.
+            </p>
+          </div>
+        </article>
+      </div>
+
+      <div class="certs-strip">
+        <span class="stack-group-label">Certifications</span>
+        <div class="pill-wrap">
+          <span class="cert-pill">Introduction to Generative AI · Google Cloud &amp; Simplilearn</span>
+          <span class="cert-pill">Django Essentials · Udemy</span>
+          <span class="cert-pill">Predictive Analysis on Data using MySQL</span>
+          <span class="cert-pill">Decode C++ with DSA</span>
+          <span class="cert-pill">Data Science &amp; Analytics</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 WORK / FEATURED PROJECTS -->
+    <section id="work" class="section container reveal">
+      <div class="section-tag"><span class="slash">//</span> 04 — Work</div>
+      <h2 class="section-heading">Featured projects.</h2>
+      <p class="section-sub">A selection of machine learning, graph deep learning, and full-stack systems I've built.</p>
+
+      <div class="filter-bar" role="tablist" aria-label="Filter projects">
+        <button class="filter-btn active" type="button" data-filter="all" role="tab" aria-selected="true">All <span>5</span></button>
+        <button class="filter-btn" type="button" data-filter="graph-ml" role="tab" aria-selected="false">Graph ML <span>3</span></button>
+        <button class="filter-btn" type="button" data-filter="applied-ai" role="tab" aria-selected="false">Applied AI <span>3</span></button>
+        <button class="filter-btn" type="button" data-filter="full-stack" role="tab" aria-selected="false">Full-Stack <span>2</span></button>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Project 1 -->
+        <article class="window-card project-card" data-tags="graph-ml">
+          <div class="window-bar">
+            <div class="window-dots" aria-hidden="true">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+            </div>
+            <span class="window-title">elliptic-gat-fraud-detection</span>
+          </div>
+          <div class="card-body">
+            <div class="proj-head">
+              <h3>Elliptic Bitcoin Fraud Detection (GAT &amp; GCN)</h3>
+              <span class="proj-accent amber" aria-hidden="true"></span>
+            </div>
+            <div class="metric-row">
+              <span class="metric-badge amber">0.8702 ROC-AUC</span>
+              <span class="metric-badge">77.19% Illicit Recall</span>
+              <span class="metric-badge">203k Nodes</span>
+            </div>
+            <p class="proj-desc">
+              3-layer multi-head Graph Attention Network (<code>GATConv</code>, 4 heads, residual skip, 175,622 params) across 49 temporal steps (strict 1–34 / 35–49 split), benchmarked against a 2-layer <code>GCNConv</code> baseline.
+            </p>
+            <div class="tech-pills">
+              <span>PyTorch Geometric</span>
+              <span>PyTorch</span>
+              <span>GATConv</span>
+              <span>scikit-learn</span>
+            </div>
+            <div class="card-links">
+              <a href="https://github.com/samratghosh-msit/elliptic-gat-fraud-detection" target="_blank" rel="noreferrer" class="card-link">
+                GAT Repository <span aria-hidden="true">↗</span>
+              </a>
+              <a href="https://github.com/samratghosh-msit/elliptic-gcn-fraud-detection" target="_blank" rel="noreferrer" class="card-link subtle">
+                GCN Baseline <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="window-card project-card" data-tags="applied-ai full-stack">
+          <div class="window-bar">
+            <div class="window-dots" aria-hidden="true">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+            </div>
+            <span class="window-title">elevator-predictive-maintenance</span>
+          </div>
+          <div class="card-body">
+            <div class="proj-head">
+              <h3>Elevator Predictive Maintenance System</h3>
+              <span class="proj-accent cyan" aria-hidden="true"></span>
+            </div>
+            <div class="metric-row">
+              <span class="metric-badge cyan">112k 4 Hz Rows</span>
+              <span class="metric-badge">152 → 17 Episodes</span>
+              <span class="metric-badge">27.15% Ramp Detect</span>
+            </div>
+            <p class="proj-desc">
+              Unsupervised 300-tree Isolation Forest pipeline over 21 engineered features across 5,062 5-second windows, isolating 5,777 corrupted entries from training and deployed in an RBAC Streamlit/SQLite portal with SHA-256 auth and Plotly replay.
+            </p>
+            <div class="tech-pills">
+              <span>Python</span>
+              <span>scikit-learn</span>
+              <span>Streamlit</span>
+              <span>Plotly</span>
+              <span>SQLite</span>
+            </div>
+            <div class="card-links">
+              <a href="https://github.com/samratghosh-msit/elevator-predictive-maintenance-system" target="_blank" rel="noreferrer" class="card-link">
+                Repository <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="window-card project-card" data-tags="applied-ai full-stack">
+          <div class="window-bar">
+            <div class="window-dots" aria-hidden="true">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+            </div>
+            <span class="window-title">residential-access-vms</span>
+          </div>
+          <div class="card-body">
+            <div class="proj-head">
+              <h3>Residential Access &amp; Visitor Management</h3>
+              <span class="proj-accent amber" aria-hidden="true"></span>
+            </div>
+            <div class="metric-row">
+              <span class="metric-badge amber">3-Tier Architecture</span>
+              <span class="metric-badge">16-Table Schema</span>
+              <span class="metric-badge">512-D InsightFace</span>
+            </div>
+            <p class="proj-desc">
+              Co-engineered AI access-control platform combining a Next.js frontend, FastAPI ML microservice, and Dockerized PostgreSQL 16. Features <code>buffalo_l</code> facial matching, anti-impersonation cosine checks, Groq/Gemini ID &amp; plate OCR, and OTP gate passes.
+            </p>
+            <div class="tech-pills">
+              <span>Next.js</span>
+              <span>FastAPI</span>
+              <span>PostgreSQL 16</span>
+              <span>Docker</span>
+              <span>InsightFace</span>
+            </div>
+            <div class="card-links">
+              <span class="card-note">Collaborative minor project</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 4 -->
+        <article class="window-card project-card" data-tags="applied-ai">
+          <div class="window-bar">
+            <div class="window-dots" aria-hidden="true">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+            </div>
+            <span class="window-title">ai-resume-screening-system</span>
+          </div>
+          <div class="card-body">
+            <div class="proj-head">
+              <h3>AI Resume Screening &amp; Job Recommendation</h3>
+              <span class="proj-accent cyan" aria-hidden="true"></span>
+            </div>
+            <div class="metric-row">
+              <span class="metric-badge cyan">Flikt Tech · 2026</span>
+              <span class="metric-badge">PDF &amp; DOCX</span>
+              <span class="metric-badge">Hybrid LLM</span>
+            </div>
+            <p class="proj-desc">
+              Built during Summer 2026 Advanced AI training: parses uploaded resumes, extracts technical/soft skills, flags skill gaps against target roles, and summarizes profiles using Gemini API (<code>gemini-2.0-flash</code>), <code>TinyLlama-1.1B-Chat</code>, and <code>flan-t5-small</code>.
+            </p>
+            <div class="tech-pills">
+              <span>Gemini API</span>
+              <span>Transformers</span>
+              <span>Gradio</span>
+              <span>PyPDF2</span>
+              <span>python-docx</span>
+            </div>
+            <div class="card-links">
+              <a href="https://github.com/samratghosh-msit/ai-resume-screening-system" target="_blank" rel="noreferrer" class="card-link">
+                Repository <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 5 -->
+        <article class="window-card project-card" data-tags="graph-ml">
+          <div class="window-bar">
+            <div class="window-dots" aria-hidden="true">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+            </div>
+            <span class="window-title">seal-gnn-fraud-detection</span>
+          </div>
+          <div class="card-body">
+            <div class="proj-head">
+              <h3>SEAL-DGCNN Financial Fraud Detection</h3>
+              <span class="proj-accent amber" aria-hidden="true"></span>
+            </div>
+            <div class="metric-row">
+              <span class="metric-badge amber">IEEE-CIS Dataset</span>
+              <span class="metric-badge">3,250 Nodes</span>
+              <span class="metric-badge">20k Labeled Edges</span>
+            </div>
+            <p class="proj-desc">
+              Formulates fraud detection as bipartite link classification (<code>card1 ↔ P_emaildomain</code>) using a SEAL-inspired DGCNN (<code>GCNConv + SortAggregation(k=30) + Conv1d/MaxPool1d</code>), imbalance-weighted <code>BCEWithLogitsLoss</code>, and NetworkX subgraph plots.
+            </p>
+            <div class="tech-pills">
+              <span>PyTorch Geometric</span>
+              <span>DGCNN</span>
+              <span>NetworkX</span>
+              <span>scikit-learn</span>
+            </div>
+            <div class="card-links">
+              <a href="https://github.com/samratghosh-msit/seal-gnn-fraud-detection" target="_blank" rel="noreferrer" class="card-link">
+                Repository <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 05 GITHUB LIVE ACTIVITY -->
+    <section id="github" class="section container reveal">
+      <div class="section-tag"><span class="slash">//</span> 05 — GitHub</div>
+      <h2 class="section-heading">The real, live activity.</h2>
+      <p class="section-sub">Stats and languages pull live from the GitHub API — no broken third-party card snapshots.</p>
+
+      <div class="gh-layout">
+        <!-- Contribution Heatmap -->
+        <div class="window-card gh-full">
+          <div class="window-bar">
+            <div class="window-dots" aria-hidden="true">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+            </div>
+            <span class="window-title">contribution graph</span>
+          </div>
+          <div class="card-body gh-chart-wrap">
+            <img
+              id="gh-chart"
+              src="https://ghchart.rshah.org/FF9F4A/samratghosh-msit"
+              alt="GitHub contribution graph for samratghosh-msit"
+              loading="lazy"
+            />
+            <p id="gh-chart-fallback" class="chart-fallback" hidden>
+              Contribution graph is currently unavailable. <a href="https://github.com/samratghosh-msit" target="_blank" rel="noreferrer">View on GitHub ↗</a>
+            </p>
+          </div>
+        </div>
+
+        <!-- Live Profile Card -->
+        <div class="window-card gh-full gh-profile-card">
+          <div class="card-body gh-profile-inner">
+            <div class="gh-profile-left">
+              <img
+                id="gh-avatar"
+                src="https://avatars.githubusercontent.com/u/145792917?v=4"
+                alt="Samrat Ghosh avatar"
+                class="gh-avatar"
+              />
+              <div>
+                <h3 id="gh-name">Samrat Ghosh</h3>
+                <div class="gh-handle">@samratghosh-msit</div>
+                <p id="gh-bio" class="gh-bio">B.Tech IT @ MSIT (GGSIPU) · Applied AI, Machine Learning &amp; Graph Neural Networks</p>
+              </div>
+            </div>
+            <a
+              href="https://github.com/samratghosh-msit"
+              target="_blank"
+              rel="noreferrer"
+              class="btn btn-amber gh-follow-btn"
+            >
+              Follow on GitHub
+            </a>
+          </div>
+        </div>
+
+        <!-- Native Stats + Live Language Breakdown -->
+        <div class="gh-two-col">
+          <div class="window-card">
+            <div class="window-bar">
+              <div class="window-dots" aria-hidden="true">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+              </div>
+              <span class="window-title">github stats</span>
+            </div>
+            <div class="card-body">
+              <div class="stats-grid">
+                <div class="stat-tile">
+                  <span id="stat-repos" class="stat-num amber">7</span>
+                  <span class="stat-lbl">Public Repos</span>
+                </div>
+                <div class="stat-tile">
+                  <span id="stat-stars" class="stat-num cyan">0</span>
+                  <span class="stat-lbl">Total Stars</span>
+                </div>
+                <div class="stat-tile">
+                  <span id="stat-followers" class="stat-num">0</span>
+                  <span class="stat-lbl">Followers</span>
+                </div>
+                <div class="stat-tile">
+                  <span id="stat-since" class="stat-num">2023</span>
+                  <span class="stat-lbl">Active Since</span>
+                </div>
+              </div>
+              <p class="stat-footnote" id="gh-api-status">Syncing live from api.github.com…</p>
+            </div>
+          </div>
+
+          <div class="window-card">
+            <div class="window-bar">
+              <div class="window-dots" aria-hidden="true">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+              </div>
+              <span class="window-title">top languages</span>
+            </div>
+            <div class="card-body">
+              <div id="lang-bar" class="lang-bar" aria-label="Repository language distribution"></div>
+              <div id="lang-list" class="lang-list"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 CONTACT -->
+    <section id="contact" class="section contact-section container reveal">
+      <div class="section-tag"><span class="slash">//</span> 06 — Contact</div>
+      <h2 class="contact-heading">
+        Building something?<br />
+        <span class="gradient-text">Let's talk.</span>
+      </h2>
+      <p class="contact-sub">
+        Open to AI/ML, Data Science, and Full-Stack Software Engineering internships, graduate roles, and technical collaborations.
+      </p>
+      <div class="hero-actions centered">
+        <a
+          href="https://github.com/samratghosh-msit"
+          target="_blank"
+          rel="noreferrer"
+          class="btn btn-amber"
+        >
+          GitHub <span aria-hidden="true">↗</span>
+        </a>
+        <a
+          href="https://www.linkedin.com/in/samrat-ghosh-886538321/"
+          target="_blank"
+          rel="noreferrer"
+          class="btn btn-outline"
+        >
+          LinkedIn <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span class="footer-copy">© 2026 Samrat Ghosh</span>
+      <div class="footer-links">
+        <a href="https://github.com/samratghosh-msit" target="_blank" rel="noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/samrat-ghosh-886538321/" target="_blank" rel="noreferrer">LinkedIn</a>
+        <a href="#top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
