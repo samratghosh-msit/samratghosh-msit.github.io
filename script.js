@@ -2,6 +2,27 @@ const GITHUB_USER = "samratghosh-msit";
 const CONTACT_EMAIL = "samratghosh1211@gmail.com";
 
 const PROJECT_DETAILS = {
+  localmesh: {
+    slug: "localmesh-architecture.json",
+    category: "Local AI Systems & Multi-Agent · 100% Offline",
+    title: "LocalMesh — Privacy-First Local Multi-Model AI Workspace",
+    summary:
+      "Desktop AI workspace for Windows tuned for 4 GB VRAM GPUs using a 4-node Ollama pipeline, zero-dependency SQLite + NumPy RAG, zero-copy file linking, and sandboxed AST tools — no PyTorch, LangChain, ChromaDB, Electron, or cloud APIs.",
+    metrics: [
+      { value: "Hit@1: 5/5", label: "RAG Retrieval (MRR 1.00)" },
+      { value: "8/8 (100%)", label: "Router Schema Accuracy" },
+      { value: "39× Faster", label: "Greeting (14.53s → 0.37s)" },
+    ],
+    highlights: [
+      "Orchestrates 4 Ollama nodes within 4 GB VRAM: CPU Embedder (all-minilm), CPU Router (gemma3:1b with strict JSON Schema enum output), GPU Drafter/Vision (qwen3.5:2b), and optional GPU Critic (phi4-mini) via keep_alive: 0 swapping in Deep Relay mode.",
+      "Zero-dependency RAG using PyMuPDF page-aware chunking, SHA-256 incremental indexing, normalized float32 SQLite BLOBs, NumPy cosine search, inline [file.pdf, p. X] citations, and zero-copy selective ~/Downloads linking.",
+      "Hardened security & desktop UX: loopback-only outbound HTTP (trust_env=False), is_relative_to() path sandboxing, AST-only safe_calculate (no eval()), async HITL approval queue for mutating file actions, SSE streaming, Anki CSV export, and full pytest + live eval harness.",
+    ],
+    stack: ["Python", "FastAPI", "Ollama", "pywebview", "PyMuPDF", "NumPy", "SQLite", "httpx", "Pydantic", "pytest"],
+    links: [
+      { label: "GitHub Repository", url: "https://github.com/samratghosh-msit/localmesh", primary: true },
+    ],
+  },
   "elliptic-gat": {
     slug: "elliptic-gat-architecture.json",
     category: "Graph ML · 0.8702 ROC-AUC",
@@ -453,7 +474,7 @@ const renderLanguages = (entries) => {
 // Default verified snapshot fallback
 renderLanguages([
   ["Jupyter Notebook", 4],
-  ["Python", 1],
+  ["Python", 2],
   ["HTML", 1],
 ]);
 
