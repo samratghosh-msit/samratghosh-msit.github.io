@@ -23,6 +23,28 @@ const PROJECT_DETAILS = {
       { label: "GitHub Repository", url: "https://github.com/samratghosh-msit/localmesh", primary: true },
     ],
   },
+  maidpc: {
+    slug: "maidpc-architecture.json",
+    category: "Windows Desktop Systems & Privacy · v1.0.0 Release",
+    title: "MaidPC — 100% Offline Windows 11 Desktop Cleaner",
+    summary:
+      "Open-source, standalone Windows 11 cleaner inspired by SD Maid (Android) — zero telemetry, zero ads, zero outbound network requests, zero background services, packaged as a portable 12.5 MB PyInstaller executable.",
+    metrics: [
+      { value: "v1.0.0", label: "Portable MaidPC.exe" },
+      { value: "0 Calls", label: "Network / Telemetry" },
+      { value: "3 Suites", label: "Unit Test Coverage" },
+    ],
+    highlights: [
+      "Hard-coded Win32 safety engine (safety.py): protects OS folders, Documents/OneDrive, SaveGames/*.sav/*.sol, browser logins/cookies, VS Code User, and Discord/Slack/Steam sessions; skips reparse points, symlinks, junctions, and Cloud Files placeholders.",
+      "6 modular scanners: age-safe System Cleaner (>48h temp, CrashDumps, read-only Windows.old advisories), App/GPU Cache Cleaner (with running-app detection), Corpse Finder (cross-references Uninstall registry, Appx & Steam manifests), interactive squarified Treemap, File-Type glob cleaner, and exact SHA-256 Duplicate Finder.",
+      "Recycle Bin deletion by default via send2trash, SSD detection, local JSON history/keep-list, optional opt-in Task Scheduler trigger, and automated unit tests (test_safety, test_corpse_scanner, test_new_features).",
+    ],
+    stack: ["Python", "CustomTkinter", "Win32 API", "psutil", "send2trash", "PyInstaller", "unittest"],
+    links: [
+      { label: "GitHub Repository", url: "https://github.com/samratghosh-msit/MaidPC", primary: true },
+      { label: "Download v1.0.0 (.exe)", url: "https://github.com/samratghosh-msit/MaidPC/releases/tag/v1.0.0", primary: false },
+    ],
+  },
   "elliptic-gat": {
     slug: "elliptic-gat-architecture.json",
     category: "Graph ML · 0.8702 ROC-AUC",
@@ -474,7 +496,7 @@ const renderLanguages = (entries) => {
 // Default verified snapshot fallback
 renderLanguages([
   ["Jupyter Notebook", 4],
-  ["Python", 2],
+  ["Python", 3],
   ["HTML", 1],
 ]);
 

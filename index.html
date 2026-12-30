@@ -179,7 +179,7 @@
   <span class="j-key">"location"</span>: <span class="j-str">"New Delhi, India"</span>,
   <span class="j-key">"degree"</span>: <span class="j-str">"B.Tech IT · MSIT '27"</span>,
   <span class="j-key">"cgpa"</span>: <span class="j-num">8.29</span>,
-  <span class="j-key">"public_repos"</span>: <span id="term-repos" class="j-num">8</span>,
+  <span class="j-key">"public_repos"</span>: <span id="term-repos" class="j-num">9</span>,
   <span class="j-key">"focus"</span>: <span class="j-str">"AI / ML &amp; Graph ML"</span>
 }</pre>
               <div class="cmd-line cmd-status">
@@ -223,7 +223,7 @@
           </div>
           <div class="meta-item">
             <span class="meta-label">Repositories</span>
-            <span class="meta-value"><span id="about-repos">8</span> public</span>
+            <span class="meta-value"><span id="about-repos">9</span> public</span>
           </div>
           <div class="meta-item">
             <span class="meta-label">Focus</span>
@@ -374,15 +374,16 @@
       <p class="section-sub">Filter by domain, or open <code>Architecture &amp; Metrics</code> on any card for a technical deep dive.</p>
 
       <div class="filter-bar" role="tablist" aria-label="Filter projects">
-        <button class="filter-btn active" type="button" data-filter="all" role="tab" aria-selected="true">All <span>6</span></button>
-        <button class="filter-btn" type="button" data-filter="graph-ml" role="tab" aria-selected="false">Graph ML <span>2</span></button>
+        <button class="filter-btn active" type="button" data-filter="all" role="tab" aria-selected="true">All <span>7</span></button>
+        <button class="filter-btn" type="button" data-filter="systems" role="tab" aria-selected="false">Systems <span>2</span></button>
         <button class="filter-btn" type="button" data-filter="applied-ai" role="tab" aria-selected="false">Applied AI <span>4</span></button>
+        <button class="filter-btn" type="button" data-filter="graph-ml" role="tab" aria-selected="false">Graph ML <span>2</span></button>
         <button class="filter-btn" type="button" data-filter="full-stack" role="tab" aria-selected="false">Full-Stack <span>3</span></button>
       </div>
 
       <div class="projects-grid">
         <!-- Project 0 (Newest Flagship) -->
-        <article class="window-card project-card" data-tags="applied-ai full-stack">
+        <article class="window-card project-card" data-tags="applied-ai full-stack systems">
           <div class="window-bar">
             <div class="window-dots" aria-hidden="true">
               <span class="dot red"></span>
@@ -418,6 +419,52 @@
                 </a>
               </div>
               <button type="button" class="arch-btn" data-project-id="localmesh">
+                Architecture &amp; Metrics <span aria-hidden="true">↗</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 1 (MaidPC) -->
+        <article class="window-card project-card" data-tags="systems">
+          <div class="window-bar">
+            <div class="window-dots" aria-hidden="true">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+            </div>
+            <span class="window-title">MaidPC</span>
+          </div>
+          <div class="card-body">
+            <div class="proj-head">
+              <h3>MaidPC — Offline Windows 11 Cleaner</h3>
+              <span class="proj-accent amber" aria-hidden="true"></span>
+            </div>
+            <div class="metric-row">
+              <span class="metric-badge amber">v1.0.0 Portable .exe</span>
+              <span class="metric-badge">100% Offline</span>
+              <span class="metric-badge">Treemap + Corpse Finder</span>
+            </div>
+            <p class="proj-desc">
+              Standalone desktop cleaner inspired by SD Maid with zero telemetry or background services. Features Win32 reparse/cloud-file safety rails, hard-coded denylist, age-safe temp cleaning, app-remnant Corpse Finder, interactive squarified treemap, and SHA-256 duplicate detection.
+            </p>
+            <div class="tech-pills">
+              <span>Python</span>
+              <span>CustomTkinter</span>
+              <span>Win32 API</span>
+              <span>send2trash</span>
+              <span>PyInstaller</span>
+            </div>
+            <div class="card-links">
+              <div class="card-links-left">
+                <a href="https://github.com/samratghosh-msit/MaidPC" target="_blank" rel="noreferrer" class="card-link">
+                  Repository <span aria-hidden="true">↗</span>
+                </a>
+                <a href="https://github.com/samratghosh-msit/MaidPC/releases/tag/v1.0.0" target="_blank" rel="noreferrer" class="card-link subtle">
+                  v1.0.0 <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+              <button type="button" class="arch-btn" data-project-id="maidpc">
                 Architecture &amp; Metrics <span aria-hidden="true">↗</span>
               </button>
             </div>
@@ -708,7 +755,7 @@
             <div class="card-body">
               <div class="stats-grid">
                 <div class="stat-tile">
-                  <span id="stat-repos" class="stat-num amber">8</span>
+                  <span id="stat-repos" class="stat-num amber">9</span>
                   <span class="stat-lbl">Public Repos</span>
                 </div>
                 <div class="stat-tile">
